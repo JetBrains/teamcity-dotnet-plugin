@@ -16,6 +16,8 @@
       "label": "Executables",
       "scope": "#/properties/executables",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "onlyDirectories": false,
         "placeholder": "tool install <toolname>",
         "description": "Specify paths to executable files (\"dotnet\" by default). [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -35,6 +37,8 @@
       "label": "Command line parameters",
       "scope": "#/properties/args",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "description": "Enter additional command line parameters for [custom command](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet)."
       }
     },

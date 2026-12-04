@@ -16,6 +16,8 @@
       "label": "Projects",
       "scope": "#/properties/projects",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "onlyDirectories": false,
         "placeholder": "App.sln Tests.csproj",
         "description": "Specify paths to projects and solutions. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -82,6 +84,8 @@
           "label": "Version suffix",
           "scope": "#/properties/version-suffix",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "placeholder": "beta"
           }
         },
@@ -98,6 +102,8 @@
           "label": "Command line parameters",
           "scope": "#/properties/args",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "description": "Enter additional command line parameters for [dotnet publish](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-publish)."
           }
         }

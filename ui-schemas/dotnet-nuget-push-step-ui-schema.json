@@ -8,6 +8,8 @@
       "label": "Packages",
       "scope": "#/properties/packages",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "onlyDirectories": false,
         "placeholder": "MyPackage.1.0.0.nupkg",
         "description": "Specify paths to nuget packages. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -65,6 +67,8 @@
           "label": "Command line parameters",
           "scope": "#/properties/args",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "description": "Enter additional command line parameters for [dotnet nuget push](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-push)."
           }
         }

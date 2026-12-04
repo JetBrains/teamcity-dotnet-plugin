@@ -16,6 +16,8 @@
       "label": "Test assemblies",
       "scope": "#/properties/assemblies",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "onlyDirectories": false,
         "placeholder": "UnitTests.dll IntegrationTests.dll",
         "description": "Specify paths to test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -50,6 +52,8 @@
           "label": "Excluded test assemblies",
           "scope": "#/properties/excluded-assemblies",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "onlyDirectories": false,
             "placeholder": "ExcludedTests.csproj",
             "description": "Specify paths to excluded test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -156,6 +160,8 @@
           "label": "Command line parameters",
           "scope": "#/properties/args",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "description": "Enter additional command line parameters for [dotnet vstest](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-vstest)."
           }
         }

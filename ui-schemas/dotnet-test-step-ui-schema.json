@@ -16,6 +16,8 @@
       "label": "Projects",
       "scope": "#/properties/projects",
       "options": {
+        "multi": true,
+        "minLines": 1,
         "onlyDirectories": false,
         "placeholder": "App.sln Tests.csproj",
         "description": "Specify paths to projects, solutions, and (since .NET SDK 3.1) test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -42,6 +44,8 @@
           "label": "Excluded projects",
           "scope": "#/properties/excluded-projects",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "onlyDirectories": false,
             "placeholder": "ExcludedTests.csproj",
             "description": "Specify paths to excluded projects, solutions, and (since .NET SDK 3.1) test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
@@ -128,6 +132,8 @@
           "label": "Command line parameters",
           "scope": "#/properties/args",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "description": "Enter additional command line parameters for [dotnet test](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-test)."
           }
         }

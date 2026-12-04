@@ -58,6 +58,8 @@
           "label": "Command line parameters",
           "scope": "#/properties/args",
           "options": {
+            "multi": true,
+            "minLines": 1,
             "description": "Enter additional command line parameters for [dotnet nuget delete](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-nuget-delete)."
           }
         }
