@@ -7,6 +7,7 @@
       "label": "Working directory",
       "scope": "#/properties/working-directory",
       "options": {
+        "pathType": "directories",
         "placeholder": "repository root",
         "description": "Optional, set if differs from the checkout directory. [Learn more](https://www.jetbrains.com/help/teamcity/?Build+Working+Directory)."
       }

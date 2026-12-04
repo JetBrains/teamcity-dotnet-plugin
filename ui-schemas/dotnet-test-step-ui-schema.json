@@ -8,6 +8,7 @@
       "label": "Working directory",
       "scope": "#/properties/working-directory",
       "options": {
+        "pathType": "directories",
         "placeholder": "repository root"
       }
     },
@@ -18,7 +19,7 @@
       "options": {
         "multi": true,
         "minLines": 1,
-        "onlyDirectories": false,
+        "pathType": "any",
         "placeholder": "App.sln Tests.csproj",
         "description": "Specify paths to projects, solutions, and (since .NET SDK 3.1) test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
       }
@@ -46,7 +47,7 @@
           "options": {
             "multi": true,
             "minLines": 1,
-            "onlyDirectories": false,
+            "pathType": "any",
             "placeholder": "ExcludedTests.csproj",
             "description": "Specify paths to excluded projects, solutions, and (since .NET SDK 3.1) test assemblies. [Wildcards](https://www.jetbrains.com/help/teamcity/wildcards.html?Wildcards) are supported."
           }
@@ -104,7 +105,7 @@
           "label": "Output directory",
           "scope": "#/properties/output-directory",
           "options": {
-            "onlyDirectories": true,
+            "pathType": "directories",
             "placeholder": "./bin/Debug",
             "description": "The directory where to place outputs."
           }
@@ -114,7 +115,7 @@
           "label": "Settings file",
           "scope": "#/properties/settings-file",
           "options": {
-            "onlyDirectories": false,
+            "pathType": "any",
             "placeholder": "./Project/.runsettings",
             "description": "The path to the run settings configuration file."
           }

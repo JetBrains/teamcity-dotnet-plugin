@@ -7,6 +7,7 @@
       "label": "Working directory",
       "scope": "#/properties/working-directory",
       "options": {
+        "pathType": "directories",
         "placeholder": "repository root",
         "description": "Optional, set if differs from the checkout directory. [Learn more](https://www.jetbrains.com/help/teamcity/?Build+Working+Directory)."
       }
@@ -27,7 +28,7 @@
       "scope": "#/properties/include-tests",
       "options": {
         "multi": true,
-        "onlyDirectories": false,
+        "pathType": "files",
         "description": "Enter comma- or newline-separated paths to assembly files relative to the checkout directory. Wildcards are supported."
       }
     },
@@ -101,7 +102,7 @@
           "label": "Path to application configuration file",
           "scope": "#/properties/config-file",
           "options": {
-            "onlyDirectories": false,
+            "pathType": "any",
             "description": "Specify the path to the application configuration file to be used by NUnit tests. Paths relative to the checkout directory are supported. [Learn more](https://www.jetbrains.com/help/teamcity/?NUnit#appConfigFile)."
           }
         },
@@ -119,7 +120,7 @@
           "scope": "#/properties/exclude-tests",
           "options": {
             "multi": true,
-            "onlyDirectories": false,
+            "pathType": "files",
             "description": "Enter comma- or newline-separated paths to assembly files relative to the checkout directory. Wildcards are supported."
           }
         },
